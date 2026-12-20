@@ -1,3 +1,5 @@
+V.1.0
+
 XS.LINK — Video Downloader Tool
 
 XS.LINK is a command-line video downloading tool designed to make downloading online videos simple, fast, and convenient.
