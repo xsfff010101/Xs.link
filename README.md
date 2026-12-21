@@ -21,7 +21,7 @@ With a clean terminal interface and multilingual support, XS.LINK aims to provid
 
 git clone https://github.com/xsfff010101/Xs.link/blob/main/XS_LINK-source.zip
 
-cd XS_LINK
+cd xs_link
 
 ./xs
 
